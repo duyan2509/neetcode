@@ -72,9 +72,9 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Problem Index
 
 <!-- PROBLEMS_INDEX:START -->
-_Total: 128 problems across 1 topic(s)._
+_Total: 129 problems across 1 topic(s)._
 
-### Data Structures & Algorithms (128)
+### Data Structures & Algorithms (129)
 
 | # | Problem |
 |---|---|
@@ -197,15 +197,16 @@ _Total: 128 problems across 1 topic(s)._
 | 117 | [subarray-sums-divisible-by-k](Data%20Structures%20%26%20Algorithms/subarray-sums-divisible-by-k/) |
 | 118 | [subtree-of-a-binary-tree](Data%20Structures%20%26%20Algorithms/subtree-of-a-binary-tree/) |
 | 119 | [sum-root-to-leaf-numbers](Data%20Structures%20%26%20Algorithms/sum-root-to-leaf-numbers/) |
-| 120 | [three-integer-sum](Data%20Structures%20%26%20Algorithms/three-integer-sum/) |
-| 121 | [time-based-key-value-store](Data%20Structures%20%26%20Algorithms/time-based-key-value-store/) |
-| 122 | [top-k-elements-in-list](Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/) |
-| 123 | [two-integer-sum](Data%20Structures%20%26%20Algorithms/two-integer-sum/) |
-| 124 | [two-integer-sum-ii](Data%20Structures%20%26%20Algorithms/two-integer-sum-ii/) |
-| 125 | [valid-binary-search-tree](Data%20Structures%20%26%20Algorithms/valid-binary-search-tree/) |
-| 126 | [valid-palindrome-ii](Data%20Structures%20%26%20Algorithms/valid-palindrome-ii/) |
-| 127 | [valid-sudoku](Data%20Structures%20%26%20Algorithms/valid-sudoku/) |
-| 128 | [validate-parentheses](Data%20Structures%20%26%20Algorithms/validate-parentheses/) |
+| 120 | [task-scheduling](Data%20Structures%20%26%20Algorithms/task-scheduling/) |
+| 121 | [three-integer-sum](Data%20Structures%20%26%20Algorithms/three-integer-sum/) |
+| 122 | [time-based-key-value-store](Data%20Structures%20%26%20Algorithms/time-based-key-value-store/) |
+| 123 | [top-k-elements-in-list](Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/) |
+| 124 | [two-integer-sum](Data%20Structures%20%26%20Algorithms/two-integer-sum/) |
+| 125 | [two-integer-sum-ii](Data%20Structures%20%26%20Algorithms/two-integer-sum-ii/) |
+| 126 | [valid-binary-search-tree](Data%20Structures%20%26%20Algorithms/valid-binary-search-tree/) |
+| 127 | [valid-palindrome-ii](Data%20Structures%20%26%20Algorithms/valid-palindrome-ii/) |
+| 128 | [valid-sudoku](Data%20Structures%20%26%20Algorithms/valid-sudoku/) |
+| 129 | [validate-parentheses](Data%20Structures%20%26%20Algorithms/validate-parentheses/) |
 <!-- PROBLEMS_INDEX:END -->
 
 ---
